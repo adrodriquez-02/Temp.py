@@ -1,0 +1,1 @@
+This project is a Python utility script developed in PyCharm that manages temporary directories, including creating, tracking, and safely deleting them. It uses context managers and file handling for cleanup operations. Libraries used include os, tempfile, logging, pathlib, itertools, and contextlib
